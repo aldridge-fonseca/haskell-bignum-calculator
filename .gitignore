@@ -1,0 +1,10 @@
+*.hi
+*.o
+*.exe
+*.out
+dist/
+dist-newstyle/
+.stack-work/
+*.swp
+*.swo
+*~
